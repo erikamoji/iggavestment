@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-12T20:57:32.415833-08:00",
+  "generated_at": "2026-12-13T03:31:24.794567-08:00",
   "next_refresh_at": "2026-12-13T05:00:00-08:00",
   "stale": false,
   "stale_feeds": [],
@@ -68,7 +68,7 @@
       "last_change": {
         "direction": "flat",
         "delta": 0,
-        "since_date": "2026-12-05"
+        "since_date": "2026-12-06"
       }
     },
     {
@@ -133,7 +133,7 @@
       "last_change": {
         "direction": "flat",
         "delta": 0,
-        "since_date": "2026-12-05"
+        "since_date": "2026-12-06"
       }
     },
     {
@@ -190,7 +190,7 @@
       "last_change": {
         "direction": "flat",
         "delta": 0,
-        "since_date": "2026-12-05"
+        "since_date": "2026-12-06"
       }
     },
     {
@@ -257,7 +257,7 @@
       "last_change": {
         "direction": "flat",
         "delta": 0,
-        "since_date": "2026-12-05"
+        "since_date": "2026-12-06"
       }
     },
     {
@@ -314,7 +314,7 @@
       "last_change": {
         "direction": "flat",
         "delta": 0,
-        "since_date": "2026-12-05"
+        "since_date": "2026-12-06"
       }
     },
     {
@@ -373,7 +373,7 @@
       "last_change": {
         "direction": "flat",
         "delta": 0,
-        "since_date": "2026-12-05"
+        "since_date": "2026-12-06"
       }
     },
     {
@@ -432,7 +432,7 @@
       "last_change": {
         "direction": "flat",
         "delta": 0,
-        "since_date": "2026-12-05"
+        "since_date": "2026-12-06"
       }
     }
   ],
